@@ -22,7 +22,7 @@
    e.g. via `python -c 'import bidict; print(bidict.__version__)'`,
    and that the new version otherwise behaves as expected.
 
-   Finally, remove the rc tag,
+   Finally, remove the rc tag and topic branch,
    along with associated automatically-published artifacts
    like `https://bidict.readthedocs.io/en/X.Y.Z.rc1/`
    (log into readthedocs and go to
