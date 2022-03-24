@@ -65,3 +65,4 @@
 1. Log into TideLift and update the
    [Security maintenance plan](https://tidelift.com/lifter/package/pypi/bidict/tasks/31769)
    to account for the new release.
+   *Note: TideLift may not pick up the new version right away.*
