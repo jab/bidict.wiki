@@ -36,7 +36,7 @@
    to show today's date,
    amend-commit, and push to the main branch.
 
-   Create and push a corresponding `vX.Y.Z` tag.
+1. Create and push a corresponding `vX.Y.Z` tag.
    *Note the initial "v"*
    (as distinct from the "rc" tags).
 
