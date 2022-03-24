@@ -8,6 +8,7 @@
 1. Create and push a corresponding tag,
    as explained in
    [release-to-test-pypi.yml](https://github.com/jab/bidict/blob/caf703e959ed4471bc391a7794411864c1d6ab9d/.github/workflows/release-to-test-pypi.yml#L5-L14).
+   *Note the lack of a "v" prefix for this "rc" tag.*
 
    A corresponding workflow run should appear
    [here](https://github.com/jab/bidict/actions?query=workflow%3A%22Release+to+Test+PyPI%22).
@@ -34,6 +35,10 @@
    [CHANGELOG.rst](https://github.com/jab/bidict/blob/main/CHANGELOG.rst)
    to show today's date,
    amend-commit, and push to the main branch.
+
+   Create and push a corresponding `vX.Y.Z` tag.
+   *Note the initial "v"*
+   (as distinct from the "rc" tags).
 
    A corresponding workflow run should appear
    [here](https://github.com/jab/bidict/actions?query=workflow%3A%22Release+to+PyPI%22).
