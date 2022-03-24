@@ -2,7 +2,7 @@
 
 1. Set [`__version__` in
    metadata.py](https://github.com/jab/bidict/blob/caf703e959ed4471bc391a7794411864c1d6ab9d/bidict/metadata.py#L10)
-   to `X.Y.Z.rc1`,
+   to `X.Y.Z.rc1` (from e.g. `X.Y.Z.dev0`),
    commit, and push to a topic branch.
 
 1. Create and push a corresponding tag,
@@ -34,7 +34,7 @@
    update the corresponding entry in
    [CHANGELOG.rst](https://github.com/jab/bidict/blob/main/CHANGELOG.rst)
    to show today's date,
-   amend-commit, and push to the main branch.
+   amend-commit, and push to `main`.
 
 1. Create and push a corresponding `vX.Y.Z` tag.
    *Note the initial "v"*
@@ -61,6 +61,11 @@
    from the `https://github.com/jab/bidict/releases/tag/vX.Y.Z` tag.
    Check the [previous releases](https://github.com/jab/bidict/releases/)
    to follow the same format.
+
+1. Set [`__version__` in
+   metadata.py](https://github.com/jab/bidict/blob/caf703e959ed4471bc391a7794411864c1d6ab9d/bidict/metadata.py#L10)
+   to e.g. `X.Y.<Z+1>.dev0`,
+   commit, and push to `main`.
 
 1. Log into TideLift and update the
    [Security maintenance plan](https://tidelift.com/lifter/package/pypi/bidict/tasks/31769)
